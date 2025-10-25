@@ -20,7 +20,7 @@ log = logging.getLogger(__name__)
 API_HLS = "https://chaturbate.com/get_edge_hls_url_ajax/"
 
 @pluginmatcher(
-    re.compile(r"https?://(\w+\.)?chaturbate\.com/(?P<username>\w+)"),
+    re.compile(r"https?://(\w+\.)?site\.com/(?P<username>\w+)/?"),
 )
 
 class Chaturbate(Plugin):
