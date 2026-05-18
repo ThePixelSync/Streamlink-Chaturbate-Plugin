@@ -1,7 +1,7 @@
 # Streamlink-Chaturbate-Plugin
 Streamlink Chaturbate Plugin
 
-Tested on Streamlink 7.5.0
+Tested on Streamlink 7.5.0 & 8.4.0
 
 Follow instruction from https://streamlink.github.io/latest/cli/plugin-sideloading.html as to how to add plugins.
 
